@@ -1,0 +1,24 @@
+.menu {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+   background-color: rgba(255, 255, 255, 0.382);
+    color: black;
+}
+header ul li {
+    margin: 0px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 2px;
+      
+}
+div.menu :hover{
+    color:rgb(226, 158, 110);
+     background-color: rgba(255, 255, 255, 0.382);
+    color: black;
+}
+
+
